@@ -10,10 +10,10 @@ export default function Navbar() {
       <div className="fixed inset-x-0 top-0 z-10 border-b border-black/5 dark:border-white/10">
         <div className="bg-white dark:bg-gray-950">
           <div className="flex h-14 items-center justify-between gap-8 px-4 sm:px-6">
-            <div className="flex items-center gap-6">
+            <div className="flex items-center gap-4">
               <Logo />
             </div>
-            <div className="flex items-center gap-4">
+            <div className="flex items-center gap-6">
               <NavBarMenu href="/" content="Docs" />
               <NavBarMenu href="/" content="Blog" />
               <NavBarMenu href="/" content="Showcase" />
